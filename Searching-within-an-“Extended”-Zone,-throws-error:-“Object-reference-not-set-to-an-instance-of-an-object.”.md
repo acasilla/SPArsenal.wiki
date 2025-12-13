@@ -39,7 +39,7 @@ You can run the following to run through ALL content DBs in the Farm and update 
     `$db.RefreshSitesInConfigurationDatabase()`<br>
 `}`<br>
 
-This should get a list of SPSites from each DB and remove\re-add them into the SiteMap table in the Configuration DB
+This should get a list of SPSites from each DB and remove\re-add them into the SiteMap table in the Configuration DB.<br>
 If you identify, in the ULS logs, the Web App and site and choose not to do ALL DBs, then you can run something like:
 
 `$webApp = Get-SPWebApplication "https://mysite.contoso.com"`<br>
