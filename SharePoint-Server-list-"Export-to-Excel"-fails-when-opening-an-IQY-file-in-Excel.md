@@ -1,4 +1,3 @@
-# SharePoint Server list "Export to Excel" fails when opening an IQY file in Excel
 
 ## Symptom
 
